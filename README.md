@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Yogind! 👋
 
-<!--
-**yogind-dev/yogind-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE | Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+I'm a computer science student interested in building
+real-world applications using programming and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Working On
+- FormPilot AI
+- Learning full-stack web development
+- Exploring Machine Learning
+
+### 💻 Skills
+- Python
+- SQL
+- C (Learning)
+- React (Learning)
+
+### 🎯 Goals
+- Build useful AI-powered applications
+- Improve problem-solving and DSA
+- Contribute to open-source projects
+
+### 📫 Connect With Me
+- GitHub: [My GitHub](https://github.com/yogind-dev)

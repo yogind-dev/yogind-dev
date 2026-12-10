@@ -13,7 +13,6 @@ real-world applications using programming and AI.
 ### 💻 Skills
 - Python
 - SQL
-- C (Learning)
 - React (Learning)
 
 ### 🎯 Goals
